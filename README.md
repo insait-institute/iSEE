@@ -50,11 +50,15 @@ use and checks its sha256. iSEE reads the 384-d patch tokens of its last layer (
 518 × 518 px on LA-CATER (37 × 37 patches) and 336 × 336 px on MOVi-C (24 × 24 patches). The backbone is never
 trained.
 
-**Checkpoints** (`checkpoints/`): the encoders `isee_lacater_static`, `isee_lacater_moving` and `isee_movi_c`, and
-the walkers `walker_lacater_{static,moving}_seed{0,1,2}` (three per camera, run as an ensemble). Each config in
-`configs/` names its checkpoints and holds every setting of the model, its training and its evaluation. All paper
-checkpoints (including KITTI, OVIS, ablations, dynamics, and baselines) are also hosted on Hugging Face at
-[INSAIT-Institute/iSEE](https://huggingface.co/INSAIT-Institute/iSEE).
+**Checkpoints** (`checkpoints/`): ready-to-run converted `.safetensors` release weights — the encoders
+`isee_lacater_static`, `isee_lacater_moving` and `isee_movi_c`, and the walkers
+`walker_lacater_{static,moving}_seed{0,1,2}` (three per camera, run as an ensemble). Each config in `configs/` names
+its checkpoints and holds every setting of the model, its training and its evaluation.
+
+All 39 raw training checkpoints from the paper (`.ckpt`/`.pt`/`.pth`, including LA-CATER, KITTI, MOVi-C, OVIS,
+ablations, MOVi-C dynamics, and trained baselines SlotContrast, RandSF.Q and Loci-Looped) are archived on Hugging Face
+at [INSAIT-Institute/iSEE](https://huggingface.co/INSAIT-Institute/iSEE); those are raw research checkpoints rather
+than the converted `.safetensors` files bundled in `checkpoints/`.
 
 **Data.** The code downloads no dataset.
 - LA-CATER, static camera: `test_data.zip`, `train_data_part_1.zip` and `train_data_part_2.zip` from the
