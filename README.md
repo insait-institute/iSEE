@@ -1,8 +1,14 @@
 # iSEE: Object Permanence through Self-Supervision
 
+**To appear in ICLR 2027**
+
 [Pramish Paudel](https://pramishp.github.io/), [Ajad Chhatkuli](https://ajadchhatkuli.github.io/), Luc Van Gool,
-Danda Pani Paudel · INSAIT, Sofia University "Kliment Ohridski" ·
-[Project page](https://insait-institute.github.io/iSEE/)
+Danda Pani Paudel · INSAIT, Sofia University "Kliment Ohridski"
+
+[Project page](https://insait-institute.github.io/iSEE/) ·
+[arXiv](https://arxiv.org/abs/2610.01201) ·
+[OpenReview](https://openreview.net/forum?id=u1thz1UhVL) ·
+[Hugging Face](https://huggingface.co/INSAIT-Institute/iSEE)
 
 <p align="center">
   <img src="assets/teaser.gif" width="480" alt="iSEE on a LA-CATER clip: the target is covered by nested cones and carried while hidden">
@@ -46,7 +52,9 @@ trained.
 
 **Checkpoints** (`checkpoints/`): the encoders `isee_lacater_static`, `isee_lacater_moving` and `isee_movi_c`, and
 the walkers `walker_lacater_{static,moving}_seed{0,1,2}` (three per camera, run as an ensemble). Each config in
-`configs/` names its checkpoints and holds every setting of the model, its training and its evaluation.
+`configs/` names its checkpoints and holds every setting of the model, its training and its evaluation. All paper
+checkpoints (including KITTI, OVIS, ablations, dynamics, and baselines) are also hosted on Hugging Face at
+[INSAIT-Institute/iSEE](https://huggingface.co/INSAIT-Institute/iSEE).
 
 **Data.** The code downloads no dataset.
 - LA-CATER, static camera: `test_data.zip`, `train_data_part_1.zip` and `train_data_part_2.zip` from the
@@ -118,11 +126,12 @@ scripts/       prepare_*, train_*, build_walker_data, eval_*, infer
 ## Citation
 
 ```bibtex
-@article{paudel2026isee,
-  title   = {iSEE: Object Permanence through Self-Supervision},
-  author  = {Paudel, Pramish and Chhatkuli, Ajad and Van Gool, Luc and Paudel, Danda Pani},
-  journal = {arXiv preprint},
-  year    = {2026}
+@inproceedings{paudel2027isee,
+  title     = {iSEE: Object Permanence through Self-Supervision},
+  author    = {Paudel, Pramish and Chhatkuli, Ajad and Van Gool, Luc and Paudel, Danda Pani},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=u1thz1UhVL}
 }
 ```
 
